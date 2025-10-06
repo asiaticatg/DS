@@ -1,0 +1,87 @@
+C:\Users\sabin\OneDrive\Área de Trabalho\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.csproj.AssemblyReference.cache
+C:\Users\sabin\OneDrive\Área de Trabalho\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.Calculadora.resources
+C:\Users\sabin\OneDrive\Área de Trabalho\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.Properties.Resources.resources
+C:\Users\sabin\OneDrive\Área de Trabalho\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.csproj.GenerateResource.cache
+C:\Users\sabin\OneDrive\Área de Trabalho\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.csproj.CoreCompileInputs.cache
+C:\Users\sabin\OneDrive\Área de Trabalho\ProjCalculadora2.0\ProjCalculadora2.0\bin\Debug\ProjCalculadora2.0.exe.config
+C:\Users\sabin\OneDrive\Área de Trabalho\ProjCalculadora2.0\ProjCalculadora2.0\bin\Debug\ProjCalculadora2.0.exe
+C:\Users\sabin\OneDrive\Área de Trabalho\ProjCalculadora2.0\ProjCalculadora2.0\bin\Debug\ProjCalculadora2.0.pdb
+C:\Users\sabin\OneDrive\Área de Trabalho\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.exe
+C:\Users\sabin\OneDrive\Área de Trabalho\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.pdb
+C:\Users\LabInfo\Desktop\ProjCalculadora2.0\ProjCalculadora2.0\bin\Debug\ProjCalculadora2.0.exe.config
+C:\Users\LabInfo\Desktop\ProjCalculadora2.0\ProjCalculadora2.0\bin\Debug\ProjCalculadora2.0.exe
+C:\Users\LabInfo\Desktop\ProjCalculadora2.0\ProjCalculadora2.0\bin\Debug\ProjCalculadora2.0.pdb
+C:\Users\LabInfo\Desktop\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.csproj.AssemblyReference.cache
+C:\Users\LabInfo\Desktop\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.Calculadora.resources
+C:\Users\LabInfo\Desktop\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.Properties.Resources.resources
+C:\Users\LabInfo\Desktop\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.csproj.GenerateResource.cache
+C:\Users\LabInfo\Desktop\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.csproj.CoreCompileInputs.cache
+C:\Users\LabInfo\Desktop\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.exe
+C:\Users\LabInfo\Desktop\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.pdb
+C:\Users\LabInfo\Desktop\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.MDI_Menu.resources
+G:\2EM2\BD II\Nova pasta\ProjCalculadora2.0\ProjCalculadora2.0\bin\Debug\ProjCalculadora2.0.exe.config
+G:\2EM2\BD II\Nova pasta\ProjCalculadora2.0\ProjCalculadora2.0\bin\Debug\ProjCalculadora2.0.exe
+G:\2EM2\BD II\Nova pasta\ProjCalculadora2.0\ProjCalculadora2.0\bin\Debug\ProjCalculadora2.0.pdb
+G:\2EM2\BD II\Nova pasta\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.csproj.AssemblyReference.cache
+G:\2EM2\BD II\Nova pasta\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.Calculadora.resources
+G:\2EM2\BD II\Nova pasta\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.MDI_Menu.resources
+G:\2EM2\BD II\Nova pasta\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.Properties.Resources.resources
+G:\2EM2\BD II\Nova pasta\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.csproj.GenerateResource.cache
+G:\2EM2\BD II\Nova pasta\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.csproj.CoreCompileInputs.cache
+G:\2EM2\BD II\Nova pasta\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.exe
+G:\2EM2\BD II\Nova pasta\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.pdb
+G:\2EM2\DS I\ProjCalculadora2.0\ProjCalculadora2.0\bin\Debug\ProjCalculadora2.0.exe.config
+G:\2EM2\DS I\ProjCalculadora2.0\ProjCalculadora2.0\bin\Debug\ProjCalculadora2.0.exe
+G:\2EM2\DS I\ProjCalculadora2.0\ProjCalculadora2.0\bin\Debug\ProjCalculadora2.0.pdb
+G:\2EM2\DS I\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.csproj.AssemblyReference.cache
+G:\2EM2\DS I\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.Calculadora.resources
+G:\2EM2\DS I\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.MDI_Menu.resources
+G:\2EM2\DS I\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.Properties.Resources.resources
+G:\2EM2\DS I\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.csproj.GenerateResource.cache
+G:\2EM2\DS I\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.csproj.CoreCompileInputs.cache
+G:\2EM2\DS I\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.exe
+G:\2EM2\DS I\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.pdb
+G:\2EM2\Nova pasta\ProjCalculadora2.0\ProjCalculadora2.0\bin\Debug\ProjCalculadora2.0.exe.config
+G:\2EM2\Nova pasta\ProjCalculadora2.0\ProjCalculadora2.0\bin\Debug\ProjCalculadora2.0.exe
+G:\2EM2\Nova pasta\ProjCalculadora2.0\ProjCalculadora2.0\bin\Debug\ProjCalculadora2.0.pdb
+G:\2EM2\Nova pasta\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.csproj.AssemblyReference.cache
+G:\2EM2\Nova pasta\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.Calculadora.resources
+G:\2EM2\Nova pasta\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.FormRadioCalc.resources
+G:\2EM2\Nova pasta\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.MDI_Menu.resources
+G:\2EM2\Nova pasta\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.Properties.Resources.resources
+G:\2EM2\Nova pasta\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.csproj.GenerateResource.cache
+G:\2EM2\Nova pasta\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.csproj.CoreCompileInputs.cache
+G:\2EM2\Nova pasta\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.exe
+G:\2EM2\Nova pasta\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.pdb
+G:\2EM2\Nova pasta\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.FormVisorUnCalc.resources
+G:\2EM2\DS I\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.FormRadioCalc.resources
+G:\2EM2\DS I\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.FormVisorUnCalc.resources
+C:\Users\LabInfo\Desktop\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.FormRadioCalc.resources
+C:\Users\LabInfo\Desktop\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.FormVisorUnCalc.resources
+G:\2EM2\DS I\Proj\ProjCalculadora2.0\ProjCalculadora2.0\bin\Debug\ProjCalculadora2.0.exe.config
+G:\2EM2\DS I\Proj\ProjCalculadora2.0\ProjCalculadora2.0\bin\Debug\ProjCalculadora2.0.exe
+G:\2EM2\DS I\Proj\ProjCalculadora2.0\ProjCalculadora2.0\bin\Debug\ProjCalculadora2.0.pdb
+G:\2EM2\DS I\Proj\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.csproj.AssemblyReference.cache
+G:\2EM2\DS I\Proj\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.Calculadora.resources
+G:\2EM2\DS I\Proj\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.FormRadioCalc.resources
+G:\2EM2\DS I\Proj\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.FormVisorUnCalc.resources
+G:\2EM2\DS I\Proj\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.MDI_Menu.resources
+G:\2EM2\DS I\Proj\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.Properties.Resources.resources
+G:\2EM2\DS I\Proj\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.csproj.GenerateResource.cache
+G:\2EM2\DS I\Proj\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.csproj.CoreCompileInputs.cache
+G:\2EM2\DS I\Proj\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.exe
+G:\2EM2\DS I\Proj\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.pdb
+G:\2EM2\DS I\1bi\ProjCalculadora2.0\ProjCalculadora2.0\ProjCalculadora2.0\bin\Debug\ProjCalculadora2.0.exe.config
+G:\2EM2\DS I\1bi\ProjCalculadora2.0\ProjCalculadora2.0\ProjCalculadora2.0\bin\Debug\ProjCalculadora2.0.exe
+G:\2EM2\DS I\1bi\ProjCalculadora2.0\ProjCalculadora2.0\ProjCalculadora2.0\bin\Debug\ProjCalculadora2.0.pdb
+G:\2EM2\DS I\1bi\ProjCalculadora2.0\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.csproj.AssemblyReference.cache
+G:\2EM2\DS I\1bi\ProjCalculadora2.0\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.exe.config
+G:\2EM2\DS I\1bi\ProjCalculadora2.0\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.Calculadora.resources
+G:\2EM2\DS I\1bi\ProjCalculadora2.0\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.FormRadioCalc.resources
+G:\2EM2\DS I\1bi\ProjCalculadora2.0\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.FormVisorUnCalc.resources
+G:\2EM2\DS I\1bi\ProjCalculadora2.0\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.MDI_Menu.resources
+G:\2EM2\DS I\1bi\ProjCalculadora2.0\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2._0.Properties.Resources.resources
+G:\2EM2\DS I\1bi\ProjCalculadora2.0\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.csproj.GenerateResource.cache
+G:\2EM2\DS I\1bi\ProjCalculadora2.0\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.csproj.CoreCompileInputs.cache
+G:\2EM2\DS I\1bi\ProjCalculadora2.0\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.exe
+G:\2EM2\DS I\1bi\ProjCalculadora2.0\ProjCalculadora2.0\ProjCalculadora2.0\obj\Debug\ProjCalculadora2.0.pdb

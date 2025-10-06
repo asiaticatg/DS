@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProjCalculadora2.0", "ProjCalculadora2.0\ProjCalculadora2.0.csproj", "{56C61680-F64D-408A-910A-BF79D8014EF4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{56C61680-F64D-408A-910A-BF79D8014EF4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{56C61680-F64D-408A-910A-BF79D8014EF4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{56C61680-F64D-408A-910A-BF79D8014EF4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{56C61680-F64D-408A-910A-BF79D8014EF4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CD2EFF26-1BD4-464D-A51D-ACB9296D0930}
+	EndGlobalSection
+EndGlobal
