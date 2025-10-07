@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <title>São Paulo FC - Histórico de Conquistas</title>
+	<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Free Web tutorials">
+    <meta name="keywords" content="HTML, CSS, JavaScript">
+    <meta name="author" content="Felipe Tudela e Sabina Yukari">
+	<link rel="icon" type="image/x-icon" href="./imagens\logospp.png">
+	<link rel="stylesheet" href="./css/bootstrap.min.css">
+	<link rel="stylesheet" href="./css/css/stylesheet.css">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous"> 
+</head>
+
+  <style>
+	
+	@media(max-width: 1000px){
+	.gallery{
+	width: 300px;
+	display: flex;
+	flex-direction: column;
+	}}	
+
+    .carousel-inner {
+        width: 100%;
+    }
+	
+	body {
+	background-color: #000;
+	}
+	
+	h1 {
+	color: #FFF;
+	}
+	
+	.form-label {
+	color: #FFF;
+	}
+	
+	.modal-title {
+	color: #000;
+	}
+	
+	p{
+	color: #FFF
+	}
+	
+	.p2{
+	color: #FFF;
+	}
+	
+	.subtitle {
+	color: #FFF
+	}
+	
+	.logo{
+	width: 70px; 
+	}
+	
+	.nav-link{
+	font-size: 20.5px;
+	}
+	
+	.galeria{
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	}
+	
+	.player_name{
+	height: 100%;
+	color: ;
+	display: flex;
+	border-radious: 15px;
+	}
+	
+	.ct-alert{
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	}
+
+  </style>
+
+	<script src="./js/js/tooltips.js"></script>
+<body>
+    
+	    <nav class="navbar navbar-expand-lg bg-body-tertiary mb-5">
+		<div class="container-fluid">
+		<a class="navbar-brand" href="#"><img src="./imagens/saopaulologo.png" class="logo"></a>
+		
+				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+				<span class="navbar-toggler-icon"></span>
+				</button>
+				
+			<div class="collapse navbar-collapse" id="navbarSupportedContent">
+			<ul class="navbar-nav me-auto mb-2 mb-lg-0">
+			
+				<li class="nav-item">
+				<a class="nav-link text-danger " aria-current="page" href="./index.html">Home</a>
+				</li>
+				
+				<li class="nav-item">
+				<a class="nav-link active" href="./sociotorcedor.html">Sócio SPFC</a>
+				</li>
+				
+				<li class="nav-item">
+				<a class="nav-link text-danger" href="./brasileirao.html">Brasileirão</a>
+				</li>
+				
+				<li class="nav-item">
+				<a class="nav-link text-danger" href="./copabrasil.html">Copa do Brasil</a>
+				</li>
+				
+				<li class="nav-item">
+				<a class="nav-link text-danger" href="./paulistao.html">Paulistão</a>
+				</li>
+				
+				<li class="nav-item">
+				<a class="nav-link text-danger" href="./mundial.html">Mundial</a>
+				</li>
+				
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle text-danger" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+					Campeonatos continentais
+					</a>
+					<ul class="dropdown-menu">
+						<li><a class="dropdown-item" href="./sula.html">Sul Americana</a></li>
+						<li><a class="dropdown-item" href="./libertadores.html">Libertadores</a></li>
+					</ul>
+				</li>
+				
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle text-danger" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+					Elencos
+					</a>
+					<ul class="dropdown-menu">
+						<li><a class="dropdown-item" href="./elenco.html">Futebol masculino</a></li>
+						<li><a class="dropdown-item" href="./feminino.html">Futebol feminino</a></li>
+						<li><a class="dropdown-item" href="./base.html">Masculino sub-20</a></li>
+					</ul>
+				</li>
+			</ul>
+			</div>
+		</div>
+	</nav>
+
+  <main
+  
+		<div class="container">
+            <h1>Escolha seu plano</h1>
+            <p>O Sócio SPFC conta com 3 planos: bronze, prata e ouro!</br> Escolha o que mais se adequa com o seu estilo de torcedor.</p>
+				
+		<div class="planos">
+		<div class="btn-group" role="group" aria-label="Basic mixed styles example">
+		  <button type="button" class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#exampleModal">Bronze</button>
+		  <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#exampleModal2">Prata</button>
+		  <button type="button" class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#exampleModal3">Ouro</button>
+		</div>
+		</div>
+		
+		<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+		  <div class="modal-dialog">
+			<div class="modal-content">
+			  <div class="modal-header">
+				<h1 class="modal-title fs-5" id="exampleModalLabel">Plano Bronze - (R$50/mês)</h1>
+				<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+			  </div>
+			  <div class="modal-body">
+				20% de desconto na compra de ingressos <br> 
+				1 dependente infantil <br> 
+				Nível 1 no acúmulo de pontos
+			  </div>
+			  <div class="modal-footer">
+				<button type="button" class="btn btn-danger" data-bs-dismiss="modal">Quero ser Bronze!</button>
+			  </div>
+			</div>
+		  </div>
+		</div>
+		
+		<div class="modal fade" id="exampleModal2" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+		  <div class="modal-dialog">
+			<div class="modal-content">
+			  <div class="modal-header">
+				<h1 class="modal-title fs-5" id="exampleModalLabel">Plano Prata - (R$80/mês)</h1>
+				<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+			  </div>
+			  <div class="modal-body">
+				50% de desconto na compra de ingressos <br>
+				30% de desconto em compras na loja <br>
+				2 dependentes infantis <br>
+				Nível 2 no acúmulo de pontos
+			  </div>
+			  <div class="modal-footer">
+				<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Quero ser Prata!</button>
+			  </div>
+			</div>
+		  </div>
+		</div>
+		
+		<div class="modal fade" id="exampleModal3" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+		  <div class="modal-dialog">
+			<div class="modal-content">
+			  <div class="modal-header">
+				<h1 class="modal-title fs-5" id="exampleModalLabel">Plano Ouro - (R$150/mês)</h1>
+				<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+			  </div>
+			  <div class="modal-body">
+				80% de desconto na compra de ingressos <br>
+				50% de desconto em compras na loja <br>
+				3 dependentes infantis e 1 convidado <br>
+				Nível 3 no acúmulo de pontos <br>
+			  </div>
+			  <div class="modal-footer">
+				<button type="button" class="btn btn-warning" data-bs-dismiss="modal">Quero ser Ouro!</button>
+			  </div>
+			</div>
+		  </div>
+		</div>
+		
+		<div class="form">
+		  <form class="row g-3">
+		  <div class="col-md-6">
+			<label for="inputEmail4" class="form-label">Nome</label>
+			<input type="text" class="form-control" id="inputName4">
+		  </div>
+		  <div class="col-md-6">
+			<label for="inputPassword4" class="form-label">Email</label>
+			<input type="email" class="form-control" id="inputEmail4">
+		  </div>
+		  <div class="col-md-6">
+			<label for="inputPassword4" class="form-label">Telefone</label>
+			<input type="text" class="form-control" id="inputNumber4">
+		  </div>
+		  <div class="col-md-6">
+			<label for="inputPassword4" class="form-label">Senha</label>
+			<input type="password" class="form-control" id="inputPassword4">
+		  </div>
+		  <div class="col-12">
+			<label for="inputAddress" class="form-label">Endereço</label>
+			<input type="text" class="form-control" id="inputAddress" placeholder="Ex: Rua São Paulo, 123">
+		  </div>
+		  <div class="col-12">
+			<label for="inputAddress2" class="form-label">Complemento</label>
+			<input type="text" class="form-control" id="inputAddress2" placeholder="Ex: apartamento, bloco...">
+		  </div>
+		  <div class="col-md-6">
+			<label for="inputCity" class="form-label">Cidade</label>
+			<input type="text" class="form-control" id="inputCity">
+		  </div>
+		  <div class="col-md-4">
+			<label for="inputState" class="form-label">Estado</label>
+			<select id="inputState" class="form-select">
+			  <option selected>SP</option>
+			  <option>RJ</option>
+			  <option>MG</option>
+			  <option>ES</option>
+			  <option>PR</option>
+			</select>
+		  </div>
+		  <div class="col-md-2">
+			<label for="inputZip" class="form-label">CPF</label>
+			<input type="text" class="form-control" id="inputCpf">
+		  </div>
+		  <div class="col-12">
+			<button type="button" class="btn btn-primary" id="liveToastBtn">Finalizar</button>
+		  </div>
+		  </div>
+		</form>
+		
+		<div class="toast-container position-fixed bottom-0 end-0 p-3">
+			<div id="liveToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+			  <div class="toast-header">
+				<img src="..." class="rounded me-2" alt="...">
+				<strong class="me-auto">São Paulo</strong>
+				<small>Agora!</small>
+				<button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+			  </div>
+			  <div class="toast-body">
+				Seu cadastro foi concluído! Verifique no e-mail cadastrado.
+			  </div>
+			</div>
+		</div>
+  </main>
+  
+  <br><br><br>
+
+  <footer>
+    <div class="container">
+      <p2>Copyright © 2024 São Paulo FC. Todos os direitos reservados.</p2>
+      <p2> Criado por Sabina Yukari & Felipe Tudela</p2>
+    </div>
+  </footer>
+  
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+	<!-- tem q baixar -->
+
+</body>
+
+</html>
